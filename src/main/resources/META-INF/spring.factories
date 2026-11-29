@@ -1,0 +1,2 @@
+org.springframework.boot.EnvironmentPostProcessor=\
+no1.libs.dockersecrets.DockerSecretsEnvironmentPostProcessor

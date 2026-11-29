@@ -12,12 +12,12 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<kotlin.version>2.3.21</kotlin.version>
-		<spring-boot.version>4.1.2</spring-boot.version>
+		<spring-boot.version>4.0.0</spring-boot.version>
 		<junit-jupiter.version>5.12.2</junit-jupiter.version>
 		<maven-surefire.version>3.5.3</maven-surefire.version>
 		<maven-install.version>3.1.4</maven-install.version>
 		<maven-enforcer.version>3.5.0</maven-enforcer.version>
-		<maven.compiler.release>25</maven.compiler.release>
+		<maven.compiler.release>17</maven.compiler.release>
 		<m2.dev.libs>${user.home}/.m2x/repository</m2.dev.libs>
 	</properties>
 
@@ -98,14 +98,14 @@
 				<version>${maven-enforcer.version}</version>
 				<executions>
 					<execution>
-						<id>require-java-25</id>
+						<id>require-java-17</id>
 						<goals>
 							<goal>enforce</goal>
 						</goals>
 						<configuration>
 							<rules>
 								<requireJavaVersion>
-									<version>[25,)</version>
+									<version>[17,)</version>
 								</requireJavaVersion>
 							</rules>
 						</configuration>

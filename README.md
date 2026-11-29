@@ -6,8 +6,8 @@ The loader registers itself through `META-INF/spring.factories`. Adding the depe
 
 ## Requirements
 
-- Java 25 or newer
-- Spring Boot 4.1 (this build is compiled against 4.1.2). `spring-boot` is a `provided` dependency, so the application supplies it
+- Java 17 or newer
+- Spring Boot 4.0 (this build is compiled against 4.0.0). `spring-boot` is a `provided` dependency, so the application supplies it
 - The processor implements `org.springframework.boot.EnvironmentPostProcessor`, the Spring Boot 4 type
 
 Kotlin is an implementation detail. An application does not need the Kotlin plugin.
@@ -107,7 +107,7 @@ Spring Boot can import a directory with `spring.config.import=configtree:/run/se
 
 ## Build
 
-The build enforces Java 25.
+The build enforces Java 17.
 
 ```bash
 mvn test

@@ -3,10 +3,10 @@
 		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
-	<groupId>no1.libs</groupId>
-	<artifactId>spring-docker-compose-secrets</artifactId>
+	<groupId>hankbenz</groupId>
+	<artifactId>spring-docker-secrets-resolver</artifactId>
 	<version>local</version>
-	<name>spring-docker-compose-secrets</name>
+	<name>spring-docker-secrets-resolver</name>
 	<description>Loads Docker Compose secrets from /run/secrets into the Spring environment.</description>
 
 	<properties>

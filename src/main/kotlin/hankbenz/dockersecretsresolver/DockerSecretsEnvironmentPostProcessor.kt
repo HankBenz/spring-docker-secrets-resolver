@@ -1,4 +1,4 @@
-package no1.libs.dockersecrets
+package hankbenz.dockersecretsresolver
 
 import org.springframework.boot.EnvironmentPostProcessor
 import org.springframework.boot.SpringApplication

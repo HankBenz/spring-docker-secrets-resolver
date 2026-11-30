@@ -1,4 +1,4 @@
-package no1.libs.dockersecrets
+package hankbenz.dockersecretsresolver
 
 import org.springframework.core.env.ConfigurableEnvironment
 import org.springframework.core.env.MapPropertySource

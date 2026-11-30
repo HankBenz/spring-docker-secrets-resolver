@@ -1,4 +1,4 @@
-package no1.libs.dockersecrets
+package hankbenz.dockersecretsresolver
 
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse

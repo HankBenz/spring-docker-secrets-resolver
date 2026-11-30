@@ -1,4 +1,4 @@
-# spring-docker-compose-secrets
+# spring-docker-secrets-resolver
 
 Loads [Docker Compose secrets](https://docs.docker.com/compose/how-tos/use-secrets/) from `/run/secrets` into the Spring `Environment`. The file name is the property name and the file contents are the value. A missing directory is ignored, so the same application starts outside Docker with no extra configuration.
 
@@ -20,7 +20,7 @@ From this repository:
 mvn install
 ```
 
-That writes `no1.libs:spring-docker-compose-secrets:local` to both local repositories:
+That writes `hankbenz:spring-docker-secrets-resolver:local` to both local repositories:
 
 - `~/.m2/repository`
 - `~/.m2x/repository`
@@ -29,8 +29,8 @@ That writes `no1.libs:spring-docker-compose-secrets:local` to both local reposit
 
 ```xml
 <dependency>
-	<groupId>no1.libs</groupId>
-	<artifactId>spring-docker-compose-secrets</artifactId>
+	<groupId>hankbenz</groupId>
+	<artifactId>spring-docker-secrets-resolver</artifactId>
 	<version>local</version>
 </dependency>
 ```
@@ -119,6 +119,8 @@ mvn install
 `DockerSecretsEnvironmentPostProcessor` delegates to `DockerSecrets`. Tests can point that class at a temporary directory instead of `/run/secrets`:
 
 ```kotlin
+import hankbenz.dockersecretsresolver.DockerSecrets
+
 DockerSecrets().apply(environment, directory)
 ```
 
